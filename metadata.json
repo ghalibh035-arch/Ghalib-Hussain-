@@ -1,0 +1,7 @@
+{
+  "name": "focous areas 2.3 & 2.4",
+  "description": "A professional decision support tool based on PMBOK Guide 8th Edition, focusing on Product Management Considerations and Project Functions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
